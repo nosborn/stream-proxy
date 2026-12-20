@@ -1,4 +1,4 @@
-FROM alpine:3.25.0
+FROM alpine:3.25.1
 
 RUN apk add --no-cache nginx-mod-stream=1.30.4-r1
 
